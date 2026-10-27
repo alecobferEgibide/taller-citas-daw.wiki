@@ -1,4 +1,4 @@
-_**CONTACTOS **_
+**CONTACTOS**
 
-**Numero:** 676700769
-**Correo:** Redfenix@gmail.com
+* **Numero:** 676700769
+* **Correo:** Redfenix@gmail.com
